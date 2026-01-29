@@ -44,3 +44,5 @@ next-env.d.ts
 
 playwright-report/
 test-results/
+apps/web/.next/
+apps/web/.turbo/
